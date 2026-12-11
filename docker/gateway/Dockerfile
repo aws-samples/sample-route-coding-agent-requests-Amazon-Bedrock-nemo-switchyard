@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
 # Switchyard source and plugin are pinned together. Keep the archive checksum
 # and revision in sync when upgrading. Upstream sources retain Apache-2.0.
-FROM public.ecr.aws/docker/library/rust:1.99.1-slim-bookworm@sha256:24707e70a4f1e23d9a7b25202ec43126d28a52294b96aad5c670df1fd1f1d400 AS switchyard-builder
+FROM public.ecr.aws/docker/library/rust:1.100.1-slim-bookworm@sha256:e7e97f5b70b6b2ddad4aa07a235d2cf56863618ea254483aebf9e93fbac6f3bc AS switchyard-builder
 RUN apt-get update \
     && apt-get install --yes --no-install-recommends patchelf python3 python3-pip python3-venv \
     && rm -rf /var/lib/apt/lists/*
