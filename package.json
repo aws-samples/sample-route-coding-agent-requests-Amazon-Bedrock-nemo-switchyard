@@ -29,7 +29,7 @@
     "test:python": "python3 -m unittest discover -s test/python -v"
   },
   "dependencies": {
-    "aws-cdk-lib": "2.274.0",
+    "aws-cdk-lib": "2.279.0",
     "constructs": "^10.4.2",
     "smol-toml": "^1.9.1",
     "yaml": "^2.8.1"
